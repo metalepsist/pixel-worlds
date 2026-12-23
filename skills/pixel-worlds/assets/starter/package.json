@@ -10,11 +10,11 @@
     "app": "vite build && cargo build --release --manifest-path src-tauri/Cargo.toml && node tools/install.mjs"
   },
   "dependencies": {
-    "@fontsource/jersey-10": "^5.3.1",
-    "three": "^0.188.0"
+    "@fontsource/jersey-10": "5.3.1",
+    "three": "0.188.0"
   },
   "devDependencies": {
-    "playwright-core": "^1.66.1",
-    "vite": "^8.4.5"
+    "playwright-core": "1.66.1",
+    "vite": "8.4.5"
   }
 }

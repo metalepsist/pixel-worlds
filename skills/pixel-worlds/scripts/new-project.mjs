@@ -15,7 +15,7 @@ for (const d of ['src/worlds', 'public/covers', 'notes']) mkdirSync(join(to, d),
 cpSync(join(SKILL, 'assets/worlds-index.js'), join(to, 'src/worlds/index.js')); cpSync(join(SKILL, 'assets/notes'), join(to, 'notes'), { recursive: true });
 if (!args.includes('--empty')) { for (const w of ['lighthouse', 'garden']) cpSync(join(SKILL, 'assets/example', w), join(to, 'src/worlds', w), { recursive: true }); cpSync(join(SKILL, 'assets/example/covers'), join(to, 'public/covers'), { recursive: true }); }
 writeFileSync(join(to, '.gitignore'), 'node_modules/\ndist/\nshots/\nsrc-tauri/target/\nsrc-tauri/gen/\n');
-for (const f of ['package.json', 'index.html', 'vite.config.js', 'src/main.js', 'tools/install.mjs', 'src-tauri/tauri.conf.json', 'src-tauri/Cargo.toml', 'src-tauri/Cargo.lock', 'src-tauri/src/main.rs']) {
+for (const f of ['package.json', 'package-lock.json', 'index.html', 'vite.config.js', 'src/main.js', 'tools/install.mjs', 'src-tauri/tauri.conf.json', 'src-tauri/Cargo.toml', 'src-tauri/Cargo.lock', 'src-tauri/src/main.rs']) {
   const p = join(to, f); let t = readFileSync(p, 'utf8').replaceAll('app.pixelgarden.desktop', `app.${slug.replaceAll('-', '')}.desktop`).replaceAll('pixel-garden', slug).replaceAll('Pixel Garden', () => name);
   if (port && f === 'package.json') t = t.replace(/--port \d+/, `--port ${port}`);
   writeFileSync(p, t);
