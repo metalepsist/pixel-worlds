@@ -35,7 +35,7 @@ The first time, Claude sets up a project with both worlds above. Drag to turn, s
 
 ## You need
 
-- [Node](https://nodejs.org) 20.12 or newer
+- [Node](https://nodejs.org) 20.19 or newer
 - Chrome or Edge with WebGPU
 - For the optional Windows desktop app: [Rust](https://rustup.rs)
 

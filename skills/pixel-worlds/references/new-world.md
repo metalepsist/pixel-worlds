@@ -17,6 +17,8 @@ For a drawn world also decide: what the top is made of (not turf), the big event
 ## 2. Start
 `node <skill>/scripts/new-world.mjs <id> "<Name>"` makes a small world that runs: a rock and a hopping creature on a bare block (`--pixel` for the pixel look). It is a frame to replace, not a layout to keep. The world is in the menu at once.
 
+Pass `<id>`, `<Name>` and finish notes as separate argv values with a structured process API. Do not build a shell command string from them.
+
 The camera's default view looks at the corner between side 0 (+z) and side 1 (+x). Put the best two caves there and leave the front corner of the ground low, so that the middle can be seen. Left on screen is (-x, +z), right is (+x, -z), back is (-x, -z).
 
 ## 3. Build, large to small

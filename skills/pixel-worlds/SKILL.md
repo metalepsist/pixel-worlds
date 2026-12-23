@@ -13,6 +13,8 @@ There are two looks:
 
 `<skill>` below is the folder this file is in. Its scripts find the project from the current folder or from `--project=<folder>`. Never write into the skill folder: everything that belongs to the user lives in their project.
 
+Pass every user-provided folder, name and note as a separate argument with a structured process API. Never interpolate one into a shell command string; the command examples below show argument boundaries, not shell escaping.
+
 ## First
 
 1. No project yet? `node <skill>/scripts/new-project.mjs <folder> "<Name>"`, then `npm install` and `npm run dev` in that folder. It starts with two example worlds: `lighthouse` (drawn) and `garden` (pixel art).
@@ -20,7 +22,7 @@ There are two looks:
 3. Start the dev server if it is not running (`npm run dev`, the port is in `package.json`).
 4. Look before changing anything: `node tools/shots.mjs --world=<id>` writes `shots/sheet.png`.
 
-Needs Node 20.12 or newer, and Chrome or Edge with WebGPU for the picture tools. The desktop app also needs Rust, and its installer is for Windows.
+Needs Node 20.19 or newer, and Chrome or Edge with WebGPU for the picture tools. The desktop app also needs Rust, and its installer is for Windows.
 
 ## Where things are
 
